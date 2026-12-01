@@ -138,6 +138,8 @@ sc.car_info()
 sc.vehical_info()
 sc.truck_info()
 '''
+
+'''
 #Hierarchy
 class Vehicle():
     def vehical_info(self):
@@ -157,4 +159,5 @@ c.car_info()
 
 sc.vehical_info()
 c.vehical_info() 
+'''
 
