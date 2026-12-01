@@ -47,7 +47,7 @@ dog.getNoOfLegs(legs)
 print(f"Name of the dog is {dog.getName(name)}")
 print(f"No of legs dog has {dog.getNoOfLegs(legs)}")
 '''
-
+'''
 class Company():
     def get_company_name(self):
         print("In the parent class")
@@ -59,3 +59,21 @@ class Employee(Company):
 
 employee = Employee()
 employee.info()
+# employee.get_company_name()
+'''
+
+#Multilevel Inheritance
+class Vehicle():
+    def vehical_info(self):
+        print("In vehical class")
+class Car(Vehicle):
+    def car_info(self):
+        print("In car class")
+class SportCar(Car):
+    def sport_info(self):
+        print("In sportcar class")
+
+sc = SportCar()
+sc.sport_info()
+sc.car_info()
+sc.vehical_info()
