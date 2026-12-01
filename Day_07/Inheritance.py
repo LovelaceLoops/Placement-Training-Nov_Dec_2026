@@ -1,0 +1,47 @@
+import math
+'''
+class Shape():
+    def cal_area(self):
+        pass
+    def cal_peri(self):
+        pass
+
+class Circle(Shape):
+    def __init__(self,r):
+        self.r = r
+    def cal_area(self):
+        return math.pi * r ** 2
+    def cal_peri(self):
+        return 2 * math.pi * r
+    
+r = float(input("Enter radius:"))
+circle = Circle(r)
+circle.cal_area()
+circle.cal_peri()
+print(f"Area of circle = {round(circle.cal_area(),2)}")
+print(f"Perimeter of the circle = {round(circle.cal_peri(),2)}")
+'''
+
+class Animal():
+    def getName(self):
+        pass
+    def getNoOfLegs(self):
+        pass
+
+class Dog(Animal):
+    def __init__(self,name,no_of_legs):
+        self.name = name
+        self.no_of_legs = no_of_legs
+    def getName(self,name):
+        return name
+    def getNoOfLegs(self,legs):
+        return legs
+
+name = input("Enter name of the dog")
+legs = 4
+
+dog = Dog(name,legs)
+dog.getName(name)
+dog.getNoOfLegs(legs)
+print(f"Name of the dog is {dog.getName(name)}")
+print(f"No of legs dog has {dog.getNoOfLegs(legs)}")
