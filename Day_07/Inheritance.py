@@ -79,7 +79,7 @@ sc.sport_info()
 sc.car_info()
 sc.vehical_info()
 '''
-
+'''
 #Class mother, Class father inherit from mother and child inherit from father
 class Mother():
     def mother(self):
@@ -95,3 +95,23 @@ c = Child()
 c.child()
 c.father()
 c.mother()
+'''
+
+#Multiple Inheritance
+class Person():
+    def person_info(self,name,age):
+        print("In Person class")
+        print(f"Name = {name}, Age = {age}")
+class Company():
+    def company_info(self,company_name,location):
+        print("In Company class")
+        print(f"CompanyName = {company_name}, Location = {location}")
+class Employee(Person,Company):
+    def employee_info(self,salary,skill):
+        print("In Employee class")
+        print(f"Salary = {salary}, Skills = {skill}")
+
+employee = Employee()
+employee.employee_info(100000 , "Python")
+employee.company_info("Google","USA")
+employee.person_info("Mrunal",20)
