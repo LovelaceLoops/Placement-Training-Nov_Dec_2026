@@ -22,6 +22,7 @@ print(f"Area of circle = {round(circle.cal_area(),2)}")
 print(f"Perimeter of the circle = {round(circle.cal_peri(),2)}")
 '''
 
+'''
 class Animal():
     def getName(self):
         pass
@@ -45,3 +46,16 @@ dog.getName(name)
 dog.getNoOfLegs(legs)
 print(f"Name of the dog is {dog.getName(name)}")
 print(f"No of legs dog has {dog.getNoOfLegs(legs)}")
+'''
+
+class Company():
+    def get_company_name(self):
+        print("In the parent class")
+        return "Google"
+class Employee(Company):
+    def info(self):
+        c_name = super().get_company_name()
+        print(f"Mrunal works at {c_name}")
+
+employee = Employee()
+employee.info()
