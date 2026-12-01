@@ -96,7 +96,7 @@ c.child()
 c.father()
 c.mother()
 '''
-
+'''
 #Multiple Inheritance
 class Person():
     def person_info(self,name,age):
@@ -115,8 +115,8 @@ employee = Employee()
 employee.employee_info(100000 , "Python")
 employee.company_info("Google","USA")
 employee.person_info("Mrunal",20)
-
-
+'''
+'''
 #Hybrid Inheritance
 class Vehicle():
     def vehical_info(self):
@@ -137,3 +137,24 @@ sc.sport_info()
 sc.car_info()
 sc.vehical_info()
 sc.truck_info()
+'''
+#Hierarchy
+class Vehicle():
+    def vehical_info(self):
+        print("In vehical class")
+class Car(Vehicle):
+    def car_info(self):
+        print("In car class")
+class SportCar(Vehicle):
+    def sport_info(self):
+        print("In sportcar class")
+
+sc = SportCar()
+sc.sport_info()
+
+c = Car()
+c.car_info()
+
+sc.vehical_info()
+c.vehical_info() 
+
