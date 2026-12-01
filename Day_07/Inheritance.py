@@ -63,6 +63,7 @@ employee.info()
 '''
 
 #Multilevel Inheritance
+'''
 class Vehicle():
     def vehical_info(self):
         print("In vehical class")
@@ -77,3 +78,20 @@ sc = SportCar()
 sc.sport_info()
 sc.car_info()
 sc.vehical_info()
+'''
+
+#Class mother, Class father inherit from mother and child inherit from father
+class Mother():
+    def mother(self):
+        print("In Mother class")
+class Father(Mother):
+    def father(self):
+        print("In Father class")
+class Child(Father):
+    def child(self):
+        print("In Child class")
+
+c = Child()
+c.child()
+c.father()
+c.mother()
