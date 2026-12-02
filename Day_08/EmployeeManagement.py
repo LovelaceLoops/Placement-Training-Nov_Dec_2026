@@ -44,17 +44,20 @@ def main():
         print("2. Find employee from list")
         print("3. Display employee list")
         print("4. Exit")
-        todo = int(input("Enter your choice: "))
-        if todo == 1:
-            system.add_employee()
-        elif todo == 2:
-            system.find_employee()
-        elif todo == 3:
-            system.display_employee()
-        elif todo == 4:
-            break
-        else:
-            print("Invalid choice")
+        try:
+            todo = int(input("Enter your choice: "))
+            if todo == 1:
+                system.add_employee()
+            elif todo == 2:
+                system.find_employee()
+            elif todo == 3:
+                system.display_employee()
+            elif todo == 4:
+                break
+            else:
+                print("Invalid choice")
+        except ValueError :
+            print("Enter valid choice")
 
 if __name__ == "__main__":
     main()
