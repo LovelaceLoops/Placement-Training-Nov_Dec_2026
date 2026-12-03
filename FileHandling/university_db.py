@@ -36,11 +36,17 @@ try:
         # cursor.execute(update_query)
         # connection.commit()
 
-        #Delete query
-        delete_query = """delete from students
-                            where student_id = 128"""
-        cursor.execute(delete_query)
-        connection.commit()
+        # #Delete query
+        # delete_query = """delete from students
+        #                     where student_id = 128"""
+        # cursor.execute(delete_query)
+        # connection.commit()
+
+        #Select query
+        cursor.execute("select * from students")
+        myresult = cursor.fetchall()
+        for data in myresult:
+            print(data)
 
 
 except Error as e:
