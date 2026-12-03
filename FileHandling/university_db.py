@@ -18,7 +18,31 @@ try:
         # cursor.execute(insert_query,values)
         # connection.commit()
 
-        
+        # Add multiple rows in enrollements table
+        # insertmany_query = """insert into students(student_id,student_name,gender,city,
+        #                     dept_id,addmission_year)
+        #                     values(%s,%s,%s,%s,%s,%s)"""
+        # values = [
+        #     (126,"Mrunal","Female","Mumbai",1,2024),
+        #     (127,"Kartik","Male","Mumbai",1,2024),
+        #     (128,"Pranay","Male","Mumbai",1,2024)
+        # ]
+        # cursor.executemany(insertmany_query,values)
+        # connection.commit()
+
+        # #Update query
+        # update_query = """update students set city = "Banglore"
+        #                     where student_id = 128 """
+        # cursor.execute(update_query)
+        # connection.commit()
+
+        #Delete query
+        delete_query = """delete from students
+                            where student_id = 128"""
+        cursor.execute(delete_query)
+        connection.commit()
+
+
 except Error as e:
     print(f"Error occured - {e}")
 
