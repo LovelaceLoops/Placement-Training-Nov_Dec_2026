@@ -42,8 +42,15 @@ try:
         # cursor.execute(delete_query)
         # connection.commit()
 
-        #Select query
-        cursor.execute("select * from students")
+        # #Select query
+        # cursor.execute("select * from students")
+        # myresult = cursor.fetchall()
+        # for data in myresult:
+        #     print(data)
+
+        #Orderby Query
+        cursor.execute("""select * from students
+                            order by student_name""")
         myresult = cursor.fetchall()
         for data in myresult:
             print(data)
