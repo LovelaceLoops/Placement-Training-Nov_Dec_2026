@@ -48,9 +48,18 @@ try:
         # for data in myresult:
         #     print(data)
 
-        #Orderby Query
-        cursor.execute("""select * from students
-                            order by student_name""")
+        # #Orderby Query
+        # cursor.execute("""select * from students
+        #                     order by student_name""")
+        # myresult = cursor.fetchall()
+        # for data in myresult:
+        #     print(data)
+
+        #Join query
+        cursor.execute("""select s.student_name,d.dept_name
+                            from students s 
+                            right join departments d
+                            on s.dept_id=d.dept_id;""")
         myresult = cursor.fetchall()
         for data in myresult:
             print(data)
