@@ -1,0 +1,2 @@
+def calculating():
+    print("Calculating....")
